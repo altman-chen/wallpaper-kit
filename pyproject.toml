@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wallpaper-kit"
+version = "0.1.0"
+description = "Package portrait artwork into phone, iPad and desktop wallpaper sets with a sticker sheet, previews and a zip archive."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "altman-chen" }]
+keywords = ["wallpaper", "image", "pillow", "packaging", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics",
+]
+dependencies = ["Pillow>=9.2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+wallpaper-kit = "wallpaper_kit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/altman-chen/wallpaper-kit"
+Issues = "https://github.com/altman-chen/wallpaper-kit/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

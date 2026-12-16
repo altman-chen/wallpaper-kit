@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Test / tooling caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated wallpaper sets and archives
+*.zip
+out/
+examples/sample-images/
+examples/dist/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
